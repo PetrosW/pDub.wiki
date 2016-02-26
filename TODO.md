@@ -22,15 +22,9 @@ priority level 2
 
 
 
--aktualizace připojených mikrofónů
-
--výběr streamu
-
--undo redo
-
-
-
-
+- aktualizace připojených mikrofónů
+- výběr streamu
+- undo redo
 
 
 - relativní pozice projektu (může být kopírován)
