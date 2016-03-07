@@ -2,7 +2,6 @@ TO-DO
 priority level 1
   - export /ffmpeg
   - export /Qt
-
   - ovládácí panel edit window
   - přehrávání nahrávek
   - grafika nahrávek (waveformy)
