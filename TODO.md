@@ -2,7 +2,7 @@ TO-DO
 priority level 1
   - export /ffmpeg
   - export /Qt
-  - časová osa se sliderem edit window
+
   - ovládácí panel edit window
   - přehrávání nahrávek
   - grafika nahrávek (waveformy)
@@ -13,24 +13,21 @@ priority level 1
   - tool-tip
       u nahrávek
       u mikrofónů
+  - relativní pozice projektu (může být kopírován)
+  - před kliknutím na export automaticky uložit
+  - po vybrání nahrávky aby byla automaticky nahoře
+  - aktualizace připojených mikrofónů
     
   - testování
     - ukládání/nahrávání projektů
+
+done level 1
+  - časová osa se sliderem edit window
     
 priority level 2
   - ukazatel hlasové úrovně 
-
-
-
-
-- aktualizace připojených mikrofónů
-- výběr streamu
-- undo redo
-
-
-- relativní pozice projektu (může být kopírován)
-- před kliknutím na export automaticky uložit
-- po vybrání nahrávky aby byla automaticky nahoře
+  - výběr streamu
+  - undo redo
 
 
 
