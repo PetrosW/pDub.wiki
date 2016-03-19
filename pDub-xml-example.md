@@ -3,7 +3,7 @@
 <pDab>
     <projectName>lol</projectName>
     <projectFolder>D:/Code/lol</projectFolder>
-    <videoFilePath>D:/Code/lol/11 Power Plant No. 33 .mp4</videoFilePath>
+    <videoFilePath>D:/Code/lol/Video.mp4</videoFilePath>
     <record id="0">
         <recordName>record0.wav</recordName>
         <startTime>18218</startTime>
