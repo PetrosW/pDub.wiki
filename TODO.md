@@ -3,7 +3,7 @@ priority level 1
   - export /ffmpeg
   - export /Qt
   - ovládácí panel edit window
-  - přehrávání nahrávek
+  - přehrávání nahrávek (částečně)
   - grafika nahrávek (waveformy)
   - nahrávání do konce videa
   - ovládání videa spíš někde na nástrojovém panelu, u videa třeba skryté (možnost full screen)
