@@ -22,13 +22,19 @@ priority level 1
     - přehrávání nahrávek
 
 done level 1
-  - časová osa se sliderem edit window
+  - tvorba oken a jejich rozmístění (ještě doupravit (dokové okna))
+  - přehrávání videa a pohyb v něm
+  - nahrávání zvuku (dabingu) (-zatím deafault mikrofón)
+  - vytvoření nového projektu, jeho ukládání/nahrávání (xml pDub formát)
+  - přesouvání nahrávek (v čase a řádcích)
+  - časová osa se sliderem edit window (+ propojení s ovládáním videa)
   - po vybrání nahrávky aby byla automaticky nahoře
     
 priority level 2
   - ukazatel hlasové úrovně 
   - výběr streamu
   - undo redo
+  - video okno jako dok
 
 
 
