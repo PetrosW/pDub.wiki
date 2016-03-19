@@ -19,6 +19,7 @@ priority level 1
     
   - testování
     - ukládání/nahrávání projektů
+    - přehrávání nahrávek
 
 done level 1
   - časová osa se sliderem edit window
