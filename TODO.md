@@ -9,9 +9,7 @@ priority level 1
   - ovládání videa spíš někde na nástrojovém panelu, u videa třeba skryté (možnost full screen)
   - připojení mikrofónů
   - klávesové zkratky
-  - tool-tip
-      u nahrávek
-      u mikrofónů
+  - tool-tip u nahrávek, u mikrofónů
   - relativní pozice projektu (může být kopírován)
   - před kliknutím na export automaticky uložit
 
