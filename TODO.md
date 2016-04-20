@@ -2,13 +2,12 @@ TO-DO
 priority level 1
   - export /ffmpeg (zvuk hotov)  (hot)
   - export /Qt (až bude ffmpeg otázka chvíle)   (hot)
-  - ovládácí panel edit window (nabundování adt)   (hot)
-  - nahrávání do konce videa (ne jako minule)   (hot)
+  - ovládácí panel edit window (nabndování adt.) (něco hotovo)   (hot)
   - ovládání videa spíš někde na nástrojovém panelu, u videa třeba skryté (možnost full screen)
   - připojení mikrofónů  (hot)
   - ovládání více mikrofónů   (hot)
   - klávesové zkratky
-  - tool-tip u nahrávek, u mikrofónů
+  - tool-tip u nahrávek(nějaký je ale chce to lepší), u mikrofónů
   - relativní pozice projektu (může být kopírován)
   - před kliknutím na export automaticky uložit
 
@@ -28,6 +27,7 @@ done level 1
   - po vybrání nahrávky aby byla automaticky nahoře
   - grafika nahrávek (waveformy)
   - přehrávání nahrávek
+  - nahrávání do konce videa (ne jako minule)
 
   - testování
     
