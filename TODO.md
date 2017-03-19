@@ -36,7 +36,7 @@ priority level 2
   - výběr streamu
   - undo redo
 
-done level 1
+done level 2
   - video okno jako dok
 
 
