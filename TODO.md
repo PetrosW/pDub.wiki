@@ -18,7 +18,7 @@ priority level 1
     - přehrávání nahrávek
 
 done level 1
-  - tvorba oken a jejich rozmístění (ještě doupravit (dokové okna))
+  - tvorba oken a jejich rozmístění (dokové okna done)
   - přehrávání videa a pohyb v něm
   - nahrávání zvuku (dabingu) (-zatím deafault mikrofón)
   - vytvoření nového projektu, jeho ukládání/nahrávání (xml pDub formát)
