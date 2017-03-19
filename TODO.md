@@ -35,6 +35,8 @@ priority level 2
   - ukazatel hlasové úrovně 
   - výběr streamu
   - undo redo
+
+done level 1
   - video okno jako dok
 
 
