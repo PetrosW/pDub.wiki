@@ -10,7 +10,6 @@ priority level 1
   - tool-tip u nahrávek(nějaký je ale chce to lepší), u mikrofónů
   - relativní pozice projektu (může být kopírován)
   - před kliknutím na export automaticky uložit
-
   - aktualizace připojených mikrofónů
     
   - testování
@@ -33,18 +32,17 @@ done level 1
     
 priority level 2
   - ukazatel hlasové úrovně 
+    - u nahrávek (GUI done)
   - výběr streamu
   - undo redo
 
 done level 2
   - video okno jako dok
-
+  - možnost vkládání vlastních zvuky, či už jindy nahraných nahrávek
 
 
 možná rozšíření
   - vkládání jako samostatný stream
-  - možnost vkládání vlastních zvuky, či už jindy nahraných nahrávek
-    - ffmpeg done
   - vystřihnutí části videa (export části s dabingem)
-    - možnost exportu video/audio only
+  - možnost exportu video/audio only
   
