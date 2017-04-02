@@ -9,7 +9,6 @@ priority level 1
   - klávesové zkratky
   - tool-tip u nahrávek(nějaký je ale chce to lepší), u mikrofónů
   - relativní pozice projektu (může být kopírován)
-  - před kliknutím na export automaticky uložit
   - aktualizace připojených mikrofónů
     
   - testování
@@ -27,6 +26,7 @@ done level 1
   - grafika nahrávek (waveformy)
   - přehrávání nahrávek
   - nahrávání do konce videa (ne jako minule)
+  - před kliknutím na export automaticky uložit
 
   - testování
     
