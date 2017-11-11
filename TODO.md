@@ -1,21 +1,23 @@
 TO-DO
-priority level 1
-  - export /ffmpeg (zvuk hotov)  (hot)
-  - export /Qt (až bude ffmpeg otázka chvíle)   (hot)
-  - ovládácí panel edit window (nabndování adt.) (něco hotovo)   (hot)
-  - ovládání videa spíš někde na nástrojovém panelu, u videa třeba skryté (možnost full screen)
-  - připojení mikrofónů  (hot)
-  - ovládání více mikrofónů   (hot)
-  - klávesové zkratky
-  - tool-tip u nahrávek(nějaký je ale chce to lepší), u mikrofónů
-  - relativní pozice projektu (může být kopírován)
-  - aktualizace připojených mikrofónů
-    
-  - testování
-    - ukládání/nahrávání projektů
-    - přehrávání nahrávek
 
-done level 1
+Big rewrite:
+  - ReWrite UI to QT5 UI XML file,
+  - Create signal/slot class controler.
+  - Try new version of QtAV.
+  - Try libmpv for playing video and sound.
+  - faster creating of waveforms 
+
+Old things to finish:
+  - more then one microphone
+  - check newly connectet microphone
+  - somehow show that microphone is working
+  - keys-shortcuts
+  - better tool-tip for records
+  - relative project file position (copy video or change video path)
+
+Testing and bug-fixing
+
+What is done in old version
   - tvorba oken a jejich rozmístění (dokové okna done)
   - přehrávání videa a pohyb v něm
   - nahrávání zvuku (dabingu) (-zatím deafault mikrofón)
@@ -27,8 +29,6 @@ done level 1
   - přehrávání nahrávek
   - nahrávání do konce videa (ne jako minule)
   - před kliknutím na export automaticky uložit
-
-  - testování
     
 priority level 2
   - ukazatel hlasové úrovně 
